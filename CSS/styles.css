@@ -1,0 +1,13 @@
+h1 {
+  color: red;
+  background-color: yellow;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 25%;
+  padding: 20px 40px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 10px 20px 45px green;
+}
+body {
+  background-color: black;
+}
